@@ -34,6 +34,9 @@
     line-height: 26px;
     letter-spacing: 0%;
 }
+.box__list__link{
+    color: #000000;
+}
 .box__one{
     display: flex;
     align-items: center;
@@ -362,5 +365,106 @@ aside .container{
     display: flex;
     gap: 10px;
     margin-bottom: 130px;
+}
+
+.footer__box__one{
+    width: 364px;
+    height: 475px;
+}
+.footer__box__one__text{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-family: Mulish;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    color: #6D7078;
+    line-height: 26px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.footer__box__one__title{
+    margin-bottom: 20px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: #222833;
+    line-height: 30px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.footer__box__one__list__item{
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 8px;
+    gap: 8px;
+}
+.footer__box__one__list__item__text{
+    font-family: Mulish;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    color: #6D7078;
+    line-height: 26px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.footer__box__two__title{
+    margin-bottom: 30px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    color: #222833;
+    line-height: 30px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.footer__box__two__list__item{
+    margin-bottom: 18px;
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 18px;
+    color: #6D7078;
+    line-height: 20px;
+    letter-spacing: 0px;
+}
+.footer__box{
+    display: flex;
+    gap: 40px;
+}
+.footer__boxone__box{
+    display: flex;
+    flex-direction: column;
+    align-items:end ;
+}
+.footer__boxone__box__title{
+    margin-bottom: 15px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    color: #222833;
+    line-height: 23px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.footer__boxone__box{
+    padding-bottom: 20px;
+    border-bottom: 1px solid #C8C9CC;
+}
+.footer__box__text{
+    margin-top: 15px;
+    margin-bottom: 100px;
+    text-align: center;
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14.67px;
+    color: #212529;
+    line-height: 22px;
+    letter-spacing: 0%;
+    vertical-align: middle;
 }
 
